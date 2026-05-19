@@ -1,0 +1,22 @@
+.git
+.gitignore
+.cursor
+*.md
+!README.md
+
+# 本地构建产物
+server/rent-house
+server/rent-house.exe
+server/*.db
+*.db
+
+# 前端开发依赖（镜像内重新安装）
+web/node_modules
+web/dist
+
+# 环境配置（通过 compose 挂载或 env_file 注入）
+.env
+
+# IDE
+.idea
+.vscode
